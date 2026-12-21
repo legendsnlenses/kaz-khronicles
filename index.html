@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b0e11">
+<meta name="description" content="Stories from Navia through the eyes of Kaz Emberlin. Explore Kaz Khronicles, meet the company, and read Kaz’s journal.">
+<meta property="og:image" content="https://legendsnlenses.github.io/kaz-khronicles/assets/kaz-cover.webp">
+<title>Kaz Khronicles · LegendsNLenses</title>
+<link rel="icon" href="legendsnlenses.png">
+<link rel="preload" href="fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/kaz-cover.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="films.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 4.35c0-1.28 1.09-1.87 2.19-1.25l13.12 7.62c1.02.6 1.02 1.96 0 2.56L7.19 20.9C6.09 21.52 5 20.93 5 19.65Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4.5V19q6-1.5 10 1.5 4-3 10-1.5V4.5Q16 3 12 6V20"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></symbol>
+<symbol id="youtube" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="4"/><path fill="currentColor" d="m10 9 5 3-5 3Z"/></symbol>
+</svg>
+<a class="skip" href="#films">Skip to films</a>
+<header>
+<div class="bar">
+<a class="brand" href="#home"><img src="legendsnlenses.png" alt="">LegendsNLenses</a>
+<nav id="navigation" aria-label="Main"><a href="#home" aria-current="location">Home</a><a href="#films">Films</a><a href="#company">The Company</a><a href="#journal">Journal</a><a href="#gallery">Gallery</a></nav>
+<div class="tools">
+<button id="sound" aria-pressed="false" aria-label="Ambient music" title="Play the Ashkalar theme"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Ambience</span><b></b></button>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+</div></div></header>
+<audio id="music" preload="none" src="assets/ashkalar.mp3" loop></audio>
+<main>
+<section id="home" aria-labelledby="series"><div class="art"></div><div id="sparks" aria-hidden="true"></div>
+<div class="wrap hero-text">
+<div class="rubric"><span class="flourish"></span>Tales from Navia<span class="flourish reverse"></span></div>
+<h1 id="series"><span>Kaz</span> <span>Khronicles</span></h1>
+<p>Follow Kaz Emberlin, a tiefling ranger on the trail of his missing grandfather.</p>
+<div class="actions">
+<button class="btn primary" id="latest"><svg><use href="#play"/></svg>Watch latest</button>
+<button class="btn" id="prologue"><svg><use href="#book"/></svg>Watch prologue</button>
+</div></div>
+</section>
+<section id="films" class="wrap content"><div class="heading"><h2>The Films</h2><div class="rule"></div>
+<label class="order"><select aria-label="Film order" id="order"><option value="new">Newest first</option><option value="old">Oldest first</option></select><svg><use href="#down"/></svg></label>
+</div>
+<div id="library"></div>
+</section>
+<section id="company" class="wrap content"><div class="heading"><h2>The Company</h2><div class="rule"></div></div><div id="portraits"></div></section>
+<section id="journal" class="wrap content"><div class="heading"><h2>Kaz’s Journal</h2><div class="rule"></div></div><div id="entries"></div></section>
+<section id="gallery" class="wrap content"><div class="heading"><h2>Gallery</h2><div class="rule"></div><div class="browse"><button id="back" aria-label="Previous gallery images"><svg class="reverse"><use href="#arr"/></svg></button><button id="forward" aria-label="Next gallery images"><svg><use href="#arr"/></svg></button></div></div><div id="stills"></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#home"><img src="legendsnlenses.png" alt="">LegendsNLenses</a><button id="channel"><svg><use href="#youtube"/></svg> @legendsnlenses</button><button id="credits">Credits</button><a href="#home" class="top">Back to top <svg><use href="#arr"/></svg></a></div></footer>
+<dialog aria-labelledby="topic"><div class="dialogbar"><div id="topic"></div><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div><div id="panel"></div></dialog>
+<noscript>Enable JavaScript to watch the films and open the journal.</noscript>
+</body></html>
